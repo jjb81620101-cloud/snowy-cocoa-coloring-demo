@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snowy Cabin &amp; Cocoa Friends — 12 Bold &amp; Easy Coloring Pages</title>
+  <meta name="description" content="Preview 4 free sample pages from Snowy Cabin &amp; Cocoa Friends Coloring Book — 12 crisp bold-and-easy winter printable coloring pages for alcohol markers, pencils &amp; crayons." />
+  <style>
+    :root {
+      --bg: #faf6f0;
+      --surface: #ffffff;
+      --ink: #241d17;
+      --muted: #6c5d50;
+      --accent: #d95d39;
+      --accent-hover: #be4a28;
+      --pine: #1f4e46;
+      --border: #e8ded1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    .hero {
+      background: linear-gradient(155deg, #1a3b36 0%, #244e47 55%, #2f3a4a 100%);
+      color: #fffaf3;
+      padding: 64px 20px 56px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      font-weight: 800;
+      line-height: 1.15;
+      max-width: 780px;
+      margin: 0 auto 16px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #e2ebe8;
+      max-width: 620px;
+      margin: 0 auto 28px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 15px 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 24px rgba(217, 93, 57, 0.35);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .cta-btn:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .secondary-note {
+      font-size: 0.92rem;
+      color: #cfe0dc;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 52px 20px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-bottom: 52px;
+    }
+
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .feature-card h3 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+      color: var(--pine);
+    }
+
+    .feature-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.5rem, 3vw, 2.1rem);
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+      margin-bottom: 52px;
+    }
+
+    .sample-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 8px 24px rgba(36, 29, 23, 0.06);
+      transition: transform 0.18s ease;
+      cursor: zoom-in;
+    }
+
+    .sample-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .sample-card img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid #ece5db;
+      display: block;
+      background: #ffffff;
+    }
+
+    .sample-caption {
+      margin-top: 12px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      text-align: center;
+      color: var(--ink);
+    }
+
+    .bottom-cta {
+      background: var(--surface);
+      border: 2px solid var(--pine);
+      border-radius: 20px;
+      padding: 40px 24px;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(31, 78, 70, 0.08);
+    }
+
+    .bottom-cta h2 {
+      font-size: 1.75rem;
+      margin-bottom: 10px;
+    }
+
+    .bottom-cta p {
+      color: var(--muted);
+      max-width: 560px;
+      margin: 0 auto 24px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 20px 40px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(18, 15, 12, 0.86);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      z-index: 999;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 92vw;
+      max-height: 90vh;
+      border-radius: 10px;
+      background: #ffffff;
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.45);
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="badge">Bold &amp; Easy Winter Edition · 12 Printable Pages</div>
+    <h1>Snowy Cabin &amp; Cocoa Friends Coloring Book</h1>
+    <p>Cute bears, foxes, bunnies &amp; penguins in oversized sweaters with steaming cocoa and snow-dusted cabins. Crisp thick black outlines built for stress-free marker &amp; pencil coloring.</p>
+    <div class="cta-row">
+      <a class="cta-btn" href="https://jjb816.gumroad.com/l/snowy-cocoa-coloring" target="_blank" rel="noopener">Get All 12 Printable Pages — $3</a>
+      <span class="secondary-note">Instant ZIP + 1-click Print-to-PDF sheet (A4 &amp; US Letter)</span>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="features">
+      <div class="feature-card">
+        <h3>Thick Bold Outlines</h3>
+        <p>Pure black-and-white line art with zero gray shading—ideal for alcohol markers, crayons, and colored pencils.</p>
+      </div>
+      <div class="feature-card">
+        <h3>12 Cozy Winter Scenes</h3>
+        <p>Hot cocoa mugs, snow globes, fireplace reading nooks, ice skating ponds, and snowy log cabins.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Instant Print-All HTML</h3>
+        <p>Includes an offline print-all sheet formatted 1 page per sheet for effortless Save-as-PDF or home printing.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Print + iPad Ready</h3>
+        <p>High-resolution portrait PNGs work on both US Letter &amp; A4 paper, or import straight into Procreate.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-header">
+        <h2>Sample Preview Gallery (4 of 12 Pages)</h2>
+        <p>Click any page to inspect the crisp, clean bold-and-easy line work up close.</p>
+      </div>
+
+      <div class="gallery">
+        <div class="sample-card" onclick="openLightbox('samples/page-01.png', 'Bear & Steaming Cocoa Mug')">
+          <img src="samples/page-01.png" alt="Sample Page 1: Bear with steaming cocoa mug" />
+          <div class="sample-caption">Page 01 · Bear &amp; Steaming Cocoa</div>
+        </div>
+        <div class="sample-card" onclick="openLightbox('samples/page-02.png', 'Snowy Log Cabin & Snowman')">
+          <img src="samples/page-02.png" alt="Sample Page 2: Snowy log cabin and snowman" />
+          <div class="sample-caption">Page 02 · Snowy Cabin &amp; Snowman</div>
+        </div>
+        <div class="sample-card" onclick="openLightbox('samples/page-03.png', 'Penguin Ice Skating')">
+          <img src="samples/page-03.png" alt="Sample Page 3: Penguin ice skating" />
+          <div class="sample-caption">Page 03 · Penguin Ice Skating</div>
+        </div>
+        <div class="sample-card" onclick="openLightbox('samples/page-04.png', 'Fox by the Fireplace')">
+          <img src="samples/page-04.png" alt="Sample Page 4: Fox reading by fireplace" />
+          <div class="sample-caption">Page 04 · Cozy Fox &amp; Fireplace</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bottom-cta">
+      <h2>Ready to Color All 12 Cozy Winter Pages?</h2>
+      <p>Download the complete 12-page printable pack + offline Save-as-PDF sheet right now for just $3.</p>
+      <a class="cta-btn" href="https://jjb816.gumroad.com/l/snowy-cocoa-coloring" target="_blank" rel="noopener">Download Full Pack on Gumroad ($3)</a>
+    </section>
+  </main>
+
+  <footer>
+    Snowy Cabin &amp; Cocoa Friends Coloring Book · Bold &amp; Easy Printable Series
+  </footer>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+  <script>
+    function openLightbox(src, alt) {
+      const lb = document.getElementById('lightbox');
+      const img = document.getElementById('lightbox-img');
+      img.src = src;
+      img.alt = alt;
+      lb.classList.add('open');
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+  </script>
+</body>
+</html>
